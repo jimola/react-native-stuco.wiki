@@ -1,7 +1,7 @@
 Welcome to the react-native-stuco wiki!  
 This will be our syllabus for the year:  
 
-Week	1:	Getting	your	environment	set	up;	Hello	World!	 
+Week	1:	Getting	your	environment	set	up;	Hello	World!  
 Week	2:	Components,	properties,	states  
 Week	3:	Mastering	Navigation  
 Week	4:	UI	development,	tips	and	tricks  
